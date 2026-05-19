@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-feature-settings: "ss01" on, "cv01" on, "cv11" on;
+}
+
+::selection {
+    background: #111827;
+    color: white;
+}
+
+input::placeholder {
+    color: #9ca3af;
+}
