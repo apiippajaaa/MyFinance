@@ -24,7 +24,7 @@
 
                 <p class="text-xs text-gray-400">
 
-                    Minimal Workspace
+                    Solusi Keuangan Tanpa Ribet
 
                 </p>
 

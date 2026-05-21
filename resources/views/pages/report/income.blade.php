@@ -31,8 +31,7 @@
 
                     <p class="mt-3 max-w-xl text-sm leading-7 text-[#6b7280]">
 
-                        Pantau seluruh pemasukan dengan tampilan
-                        yang lebih rapi, ringan, dan mudah dipahami.
+                        Kelola pemasukan untuk membantu melihat pola keuangan setiap hari.
 
                     </p>
 
@@ -181,7 +180,7 @@
 
                     <p class="mt-1 text-sm text-gray-500">
 
-                        Semua histori pemasukan berdasarkan filter.
+                        Semua riwayat pemasukan.
 
                     </p>
 

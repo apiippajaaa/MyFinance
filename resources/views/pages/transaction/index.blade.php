@@ -23,9 +23,7 @@
 
                     <p class="mt-2 max-w-lg text-sm leading-6 text-gray-500">
 
-                        Kelola pemasukan, pengeluaran, dan transfer
-                        dengan pengalaman yang lebih clean dan fokus.
-
+                        Kelola pemasukan, pengeluaran, dan transfer dengan lebih rapi dan mudah dipantau.
                     </p>
 
                 </div>

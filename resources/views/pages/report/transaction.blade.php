@@ -14,9 +14,8 @@
                     </h1>
 
                     <p class="mt-3 text-sm leading-7 text-[#64748b]">
-                        Lihat seluruh riwayat pemasukan, pengeluaran,
-                        dan transfer dalam tampilan yang lebih clean,
-                        ringan, dan nyaman dipantau.
+                        Lihat seluruh riwayat pemasukan, pengeluaran, dan transfer dalam satu tempat agar aktivitas
+                        keuangan lebih mudah dipantau.
                     </p>
 
                 </div>
@@ -101,7 +100,7 @@
                     </h2>
 
                     <p class="mt-1 text-sm text-[#64748b]">
-                        Aktivitas transaksi berdasarkan filter yang dipilih.
+                        Seluruh riwayat aktivitas transaksi.
                     </p>
 
                 </div>

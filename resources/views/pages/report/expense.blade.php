@@ -30,8 +30,7 @@
 
                     <p class="mt-3 max-w-xl text-sm leading-7 text-[#6b7280]">
 
-                        Pantau seluruh pengeluaran dengan tampilan
-                        yang lebih ringan, fokus, dan nyaman digunakan.
+                        Kelola pengeluaran untuk membantu melihat pola keuangan setiap hari.
 
                     </p>
 
@@ -180,7 +179,7 @@
 
                     <p class="mt-1 text-sm text-gray-500">
 
-                        Semua histori pengeluaran berdasarkan filter.
+                        Semua riwayat pengeluaran.
 
                     </p>
 

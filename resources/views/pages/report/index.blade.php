@@ -30,8 +30,7 @@
 
                     <p class="mt-3 max-w-xl text-sm leading-7 text-[#6b7280]">
 
-                        Pantau pemasukan, pengeluaran, dan aktivitas keuangan
-                        dengan tampilan yang lebih ringan dan mudah dipahami.
+                        Pantau pemasukan, pengeluaran, dan aktivitas keuangan agar lebih mudah dipahami dan tetap rapi.
 
                     </p>
 

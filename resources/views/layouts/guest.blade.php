@@ -57,19 +57,19 @@
                         </h1>
 
                         <p class="text-xs text-gray-400">
-                            Minimal Finance Platform
+                            Solusi Keuangan Tanpa Ribet
                         </p>
 
                     </div>
 
                 </a>
 
-                <div
+                {{-- <div
                     class="hidden rounded-full border border-black/5 bg-white px-4 py-2 text-xs font-medium text-gray-500 shadow-sm sm:block">
 
                     Clean • Minimal • Focused
 
-                </div>
+                </div> --}}
 
             </header>
 
@@ -84,24 +84,20 @@
                         <div
                             class="mb-5 inline-flex rounded-full bg-white px-4 py-2 text-xs font-semibold text-[#111111] shadow-sm ring-1 ring-black/5">
 
-                            Modern Financial Workspace
+                            Platform Finansial Modern
 
                         </div>
 
                         <h2
                             class="max-w-xl text-[52px] font-semibold leading-[0.95] tracking-[-0.06em] text-[#111111] sm:text-[68px]">
 
-                            Finance
-                            made
-                            simpler.
+                            Catat, Pantau, Dan Kelola Dengan Mudah
 
                         </h2>
 
                         <p class="mt-8 max-w-md text-[15px] leading-7 text-gray-500">
 
-                            Designed for people who prefer
-                            clarity over complexity.
-                            Clean experience with modern workflow.
+                            Kelola keuangan harian dengan cara yang lebih sederhana, rapi, dan mudah dipahami.
 
                         </p>
 

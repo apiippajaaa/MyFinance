@@ -77,7 +77,7 @@
 
                             <i class="fa-regular fa-user text-sm"></i>
 
-                            Profile
+                            Profil
 
                         </a>
 
@@ -87,7 +87,7 @@
 
                             <i class="fa-regular fa-credit-card text-sm"></i>
 
-                            Accounts
+                            Akun Keuangan
 
                         </a>
 
@@ -97,7 +97,7 @@
 
                             <i class="fa-regular fa-folder text-sm"></i>
 
-                            Categories
+                            Kategori
 
                         </a>
 

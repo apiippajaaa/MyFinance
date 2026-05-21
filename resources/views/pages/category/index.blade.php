@@ -12,8 +12,7 @@
                 </h1>
 
                 <p class="mt-3 max-w-2xl text-sm leading-7 text-[#64748b]">
-                    Kelola kategori pemasukan dan pengeluaran dengan tampilan yang lebih bersih,
-                    ringan, dan nyaman digunakan.
+                    Kelola kategori pemasukan dan pengeluaran dengan lebih rapi dan nyaman digunakan.
                 </p>
 
             </div>

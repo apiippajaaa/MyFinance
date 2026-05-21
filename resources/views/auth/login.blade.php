@@ -6,20 +6,20 @@
 
         <div class="mb-4 inline-flex rounded-full bg-[#eef2ff] px-4 py-2 text-xs font-semibold text-[#4338ca]">
 
-            Welcome Back
+            Selamat Datang Kembali
 
         </div>
 
         <h2 class="text-[32px] font-semibold leading-tight tracking-[-0.03em] text-[#111827]">
 
-            Sign in to your
-            account
+            Masuk ke
+            akun Anda
 
         </h2>
 
         <p class="mt-3 text-sm leading-6 text-gray-500">
 
-            Continue managing your finance activity and analytics.
+            Lanjutkan mengelola aktivitas dan catatan keuangan Anda.
 
         </p>
 
@@ -37,7 +37,7 @@
             <x-input-label for="email" value="Email" class="mb-2 text-sm font-medium text-gray-700" />
 
             <x-text-input id="email" type="email" name="email" :value="old('email')" required autofocus
-                autocomplete="username" placeholder="you@example.com"
+                autocomplete="username" placeholder="nama@contoh.com"
                 class="h-14 w-full rounded-2xl border-0 bg-[#f5f7fb] px-5 text-sm ring-1 ring-transparent transition duration-200 focus:bg-white focus:ring-[#c7d2fe]" />
 
             <x-input-error :messages="$errors->get('email')" class="mt-2" />
@@ -49,13 +49,13 @@
 
             <div class="mb-2 flex items-center justify-between">
 
-                <x-input-label for="password" value="Password" class="text-sm font-medium text-gray-700" />
+                <x-input-label for="password" value="Kata Sandi" class="text-sm font-medium text-gray-700" />
 
                 @if (Route::has('password.request'))
                     <a href="{{ route('password.request') }}"
                         class="text-xs font-medium text-gray-500 transition hover:text-black">
 
-                        Forgot password?
+                        Lupa kata sandi?
 
                     </a>
                 @endif
@@ -77,7 +77,7 @@
 
             <span class="text-sm text-gray-500">
 
-                Keep me signed in
+                Tetap masuk
 
             </span>
 
@@ -87,18 +87,18 @@
         <button type="submit"
             class="flex h-14 w-full items-center justify-center rounded-2xl bg-[#111827] text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-black">
 
-            Sign In
+            Masuk
 
         </button>
 
         <!-- Bottom -->
         <p class="text-center text-sm text-gray-500">
 
-            Don’t have an account?
+            Belum punya akun?
 
             <a href="{{ route('register') }}" class="font-semibold text-[#111827] hover:underline">
 
-                Create account
+                Buat akun
 
             </a>
 

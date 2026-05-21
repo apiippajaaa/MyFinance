@@ -12,8 +12,7 @@
                 </h1>
 
                 <p class="mt-2 max-w-2xl text-sm leading-7 text-[#64748b]">
-                    Kelola seluruh akun keuangan dengan tampilan yang lebih ringan,
-                    bersih, dan mudah dipantau.
+                    Kelola seluruh akun keuangan agar saldo dan aktivitas transaksi lebih mudah dipantau.
                 </p>
 
             </div>
